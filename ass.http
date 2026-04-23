@@ -28,6 +28,25 @@ Content-Type: application/json
    "school_id":1
 }
 
+###
+POST http://localhost:3004/ass/course 
+Content-Type: application/json  
+
+{
+    "course_name": "math"
+}
+
+###
+POST http://localhost:3004/ass/studentCourse
+Content-Type: application/json  
+
+{
+    "student_id": 2 , 
+    "course_id" : 3, 
+    "gender" : "male"
+}
+
+
 
 
 
