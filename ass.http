@@ -1,0 +1,39 @@
+### 
+POST  http://localhost:3004/ass 
+Content-Type: application/json 
+
+{
+   "card_number": 117874, 
+   "student_id" : 2
+}
+
+
+### 
+POST http://localhost:3004/ass/school
+Content-Type: application/json 
+
+
+{
+   "school_name": "mordern public school"
+}
+
+### 
+POST http://localhost:3004/ass/student
+Content-Type: application/json  
+
+{
+  "name":"golu pandey", 
+  "age" : "24",  
+   "email": "golu.g.pandey@outlook.com", 
+   "school_id":1
+}
+
+
+
+
+
+
+
+
+
+
